@@ -128,6 +128,19 @@ subclasses:
 - class: Ca-rich
   tags: [hydrogen poor]
   other names: [Ca strong]
+  subclasses:
+    - class: Ia-Ca-rich
+      tags: [thermonuclear]
+      other names: [SN Ia-Ca-rich]
+    - class: Ib-Ca-rich
+      tags: [helium rich]
+      other names: [SN Ib-Ca-rich]
+    - class: Ic-Ca-rich
+      tags: [no helium]
+      other names: [SN Ic-Ca-rich]
+    - class: Ib/c-Ca-rich
+      tags: [unclear which subclass]
+      other names: [SN Ib/c-Ca-rich]
 - class: ILRT
   comments: |
       Transient of uncertain origin with luminosity between classical novae and core-collapse SNe.
